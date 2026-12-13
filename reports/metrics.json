@@ -1,0 +1,79 @@
+{
+  "seed": 81,
+  "validation": {
+    "arithmetic_only": {
+      "hits": 68,
+      "errors": 139,
+      "recall": 0.4892,
+      "ap": 0.7005
+    },
+    "logistic": {
+      "hits": 100,
+      "errors": 139,
+      "recall": 0.7194,
+      "ap": 1.0
+    },
+    "forest": {
+      "hits": 100,
+      "errors": 139,
+      "recall": 0.7194,
+      "ap": 1.0
+    },
+    "rules": {
+      "hits": 100,
+      "errors": 139,
+      "recall": 0.7194,
+      "ap": 1.0
+    },
+    "with_lineage": {
+      "hits": 100,
+      "errors": 139,
+      "recall": 0.7194,
+      "ap": 1.0
+    }
+  },
+  "holdout": {
+    "arithmetic_only": {
+      "hits": 49,
+      "errors": 152,
+      "recall": 0.3224,
+      "ap": 0.5187
+    },
+    "logistic": {
+      "hits": 97,
+      "errors": 152,
+      "recall": 0.6382,
+      "ap": 0.8164
+    },
+    "forest": {
+      "hits": 98,
+      "errors": 152,
+      "recall": 0.6447,
+      "ap": 0.8064
+    },
+    "rules": {
+      "hits": 98,
+      "errors": 152,
+      "recall": 0.6447,
+      "ap": 0.7572
+    },
+    "with_lineage": {
+      "hits": 100,
+      "errors": 152,
+      "recall": 0.6579,
+      "ap": 1.0
+    }
+  },
+  "selected": "logistic",
+  "lineage_confusion": {
+    "tp": 152,
+    "fp": 0,
+    "fn": 0
+  },
+  "rule_confusion": {
+    "tp": 98,
+    "fp": 0,
+    "fn": 54,
+    "tn": 328
+  }
+}
